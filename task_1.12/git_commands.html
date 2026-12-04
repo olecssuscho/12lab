@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Git_commands</title>
+            <meta charset="UTF-8"> 
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <div style="width: 100%;">
+            <div class="head">    
+                <div class="description" style="width: 30%;">
+                    <p class="blog">Мій особистий блог</p>
+                    <p class="me">Сушко Олександр</p>                 
+                </div>           
+                <div class="login" style="width: 13%;">
+                    <p>Вхід</p>
+                    <p>Реєстрація</p>
+                </div>
+            </div>
+            <div class="body">
+                <div class="column">
+                    <div class="c_repo">
+                        <div class="title">
+                            <div class="create_a_repo">
+                                Create a Repository
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            From scrath create a new local repository
+                        </div>
+                        <div class="text_black_bold">
+                            $ git init [project_name]
+                        </div>
+                        <div class="text_black">
+                            Download form an existing repository
+                        </div>
+                        <div class="text_black_bold">
+                            $ git clone my_url
+                        </div>
+                    </div>
+                    <div class="o_repo">
+                        <div class="title">
+                            <div class="obs_repo">
+                                Observe your Repository
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            List new or not modified files not yet commited
+                        </div>
+                        <div class="text_black_bold">
+                            $ git status
+                        </div>
+                        <div class="text_black">
+                            Show the changes to files not yet staged
+                        </div>
+                        <div class="text_black_bold">
+                            $ git diff
+                        </div>
+                        <div class="text_black">
+                            Show the chenges to staged fields
+                        </div>
+                        <div class="text_black_bold">
+                            $ git diff --cache
+                        </div>
+                        <div class="text_black">
+                            Show all staged and unstaged file changes
+                        </div>
+                        <div class="text_black_bold">
+                            $ git diff HEAD
+                        </div>
+                        <div class="text_black">
+                            Show changes between two commit ids
+                        </div>
+                        <div class="text_black_bold">
+                            $ git diff commit1 commit2
+                        </div>
+                        <div class="text_black">
+                            List the change dates and authors for a file
+                        </div>
+                        <div class="text_black_bold">
+                            $ git blame [file]
+                        </div>
+                        <div class="text_black">
+                            Show the file changes for a commit id and/or file
+                        </div>
+                        <div class="text_black_bold">
+                            $ git show [commit]:[file]
+                        </div>
+                        <div class="text_black">
+                            Show full change history
+                        </div>
+                        <div class="text_black_bold">
+                            $ git log
+                        </div>
+                        <div class="text_black">
+                            Show change history for file/directory including diffs
+                        </div>
+                        <div class="text_black_bold">
+                            $ git log -p [file/directory]
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="w_branch">
+                        <div class="title">
+                            <div class="w_branch">
+                                Working with branches
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            List all local branches
+                        </div>
+                        <div class="text_black_bold">
+                            $ git branch
+                        </div>
+                        <div class="text_black">
+                            List all local branches local and remote
+                        </div>
+                        <div class="text_black_bold">
+                            $ git branch - av
+                        </div>
+                        <div class="text_black">
+                            Switch to a branch,my_branch,and update working directory
+                        </div>
+                        <div class="text_black_bold">
+                            $ git checkout my_branch
+                        </div>
+                        <div class="text_black">
+                            Create a new branch called new_branch
+                        </div>
+                        <div class="text_black_bold">
+                            $ git branch new_branch
+                        </div>
+                        <div class="text_black">
+                            Delete the cranch called my_branch
+                        </div>
+                        <div class="text_black_bold">
+                            $ git branch -d my_branch
+                        </div>
+                        <div class="text_black">
+                            Merge branch_a into branch_b
+                        </div>
+                        <div class="text_black_bold">
+                            $ git checkout branch_b
+                            $ git merge branch_a
+                        </div>
+                        <div class="text_black">
+                            Tag the current commit
+                        </div>
+                        <div class="text_black_bold">
+                            $ git tag my_tag
+                        </div>
+                    </div>
+                    <div class="m_change">
+                        <div class="title">
+                            <div class="m_change">
+                                Make a change
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            Stage the file ready for commit
+                        </div>
+                        <div class="text_black_bold">
+                            $ git add [file]
+                        </div>
+                        <div class="text_black">
+                           Stage all changed files ready for commits
+                        </div>
+                        <div class="text_black_bold">
+                            $ git add .
+                        </div>
+                        <div class="text_black">
+                            Commit all staged files to versioned histoty
+                        </div>
+                        <div class="text_black_bold">
+                            $ git commit -m "commit message"
+                        </div>
+                        <div class="text_black">
+                            Commit all your tracked files to versioned history
+                        </div>
+                        <div class="text_black_bold">
+                            $ git commit -am "commit message"
+                        </div>
+                        <div class="text_black">
+                            Unstages file, keeping the file changes 
+                        </div>
+                        <div class="text_black_bold">
+                            $ git reset [file]
+                        </div>
+                        <div class="text_black">
+                            Revert everything to the last commit
+                        </div>
+                        <div class="text_black_bold">
+                            $ git reset --hard
+                        </div>
+                        <div class="text_black">
+                            Tag the current commit
+                        </div>
+                        <div class="text_black_bold">
+                            $ git tag my_tag
+                        </div>
+                    </div>
+                </div>
+                <div class="column">
+                    <div class="synchronize">
+                        <div class="title">
+                            <div class="synchronize">
+                                Synchronize
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            Get the latest changes from origin(no merge)
+                        </div>
+                        <div class="text_black_bold">
+                            $ git fetch
+                        </div>
+                        <div class="text_black">
+                            Fetch the latest changes from origin and merge
+                        </div>
+                        <div class="text_black_bold">
+                            $ git pull
+                        </div>
+                        <div class="text_black">
+                            Fetch the latest changes from origin and rebase
+                        </div>
+                        <div class="text_black_bold">
+                            $ git pull --rebase
+                        </div>
+                        <div class="text_black">
+                            Push the local changes to the origin
+                        </div>
+                        <div class="text_black_bold">
+                            $ git push
+                        </div>
+                    </div>
+                    <div class="finally">
+                        <div class="title">
+                            <div class="finally">
+                                Finally
+                            </div>
+                        </div>
+                        <div class="text_black">
+                            When in doubt,use git help
+                        </div>
+                        <div class="text_black_bold">
+                            $ git command --help
+                        </div>
+                        <div class="text_black">
+                            Or visit <a href="https://training.github.com/">https://training.github.com/</a>
+                            for official Github trainig
+                        </div>
+                    </div>
+                </div>  
+            </div>
+            <div class="fotter">
+                <div class="fotter-text">Всі права захищені</div>
+                <div class="fotter-text">Розробник Сушко О.Ю.</div>
+            </div>
+        </div>
+    </body>
+</html>
