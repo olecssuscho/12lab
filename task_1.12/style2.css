@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  
+}
+.head{
+    display: flex;
+    background-color: blue;
+    min-height: 60px;
+    justify-content: space-between;
+    border-bottom: solid 1px red;
+    margin-bottom: 5px;
+}
+.description{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.login{
+    display: flex;
+    justify-content: space-between;
+    margin-right: 8px;
+    vertical-align:middle;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.body{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: white;
+    justify-content: center;
+}
+.git_command{
+    font-family: 'Times New Roman', Times, serif;
+    color:black;
+    font-weight: bold;
+    font-size: 20px;
+}
+.blog{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    font-size: 30px;
+    text-align: center;
+    margin: 0px;
+}
+.me{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:white;
+    font-size: 15px;
+    text-align: center;
+    margin: 0px;
+}
+.title{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+.title .create_a_repo{
+    color:aqua;
+}
+.title .obs_repo{
+    color:darkblue;
+}
+.title .w_branch{
+    color:lawngreen;
+}
+.title .m_change{
+    color:green;
+}
+.title .synchronize{
+    color:orange;
+}
+.title .finally{
+    color:red;
+}
+.body .column{
+    display: flex;
+    flex-direction: column;
+}
+.body .row{
+    display: flex;
+    flex-direction: row;    
+}
+.text_black_bold{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    font-weight: bold;
+    font-size: 10px;
+    text-align: left;
+    margin-bottom: 15px;
+}
+.text_black{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    font-weight:900;
+    font-size: 10px;
+    text-align: left;
+}
+.c_repo{
+    margin-bottom: 15px;
+}
+.o_repo{
+    margin-bottom: 15px;
+}
+.w_branch{
+    margin-bottom: 15px;
+}
+.m_change{
+    margin-bottom: 15px;
+}
+.synchronize{
+    margin-bottom: 15px;
+}
+.finally{
+    margin-bottom: 15px;
+}
+.fotter-text{
+    color: white;
+    vertical-align: bottom;
+    margin: 0px;    
+    font-size: 16px;
+}
+.fotter{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px;
+}
